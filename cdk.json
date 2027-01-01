@@ -1,0 +1,7 @@
+{
+  "app": "PYTHONPATH=src:. python3 infra/app.py",
+  "watch": {
+    "include": ["infra/**", "src/**"],
+    "exclude": ["**/__pycache__", "**/.venv/**"]
+  }
+}
